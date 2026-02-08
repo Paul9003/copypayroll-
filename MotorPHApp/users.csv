@@ -1,0 +1,4 @@
+username,password,role,employeeId
+admin,admin123,Admin,ADMIN001
+hr1,hr123,HR,HR001
+emp1,emp123,Employee,EMP001
