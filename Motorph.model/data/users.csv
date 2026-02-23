@@ -1,0 +1,4 @@
+userId,username,password,email,role,isActive
+1,admin,admin123,admin@motorph.com,ADMIN,true
+2,mgarcia,pass123,manuel.garcia@motorph.com,Chief Executive Officer,true
+3,alim,pass123,antonio.lim@motorph.com,Chief Operation Officer,true
